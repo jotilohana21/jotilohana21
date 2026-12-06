@@ -1,75 +1,69 @@
-<!-- ========================================================= -->
-<!--                         HEADER                            -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-<img src="./profile/banner.svg" width="100%" alt="Joti Lohana, AI/ML Engineer, Data Science and Software Developer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=BD5579&center=true&vCenter=true&width=820&lines=Building+explainable%2C+reliable+AI+systems;Computer+Vision+%7C+Generative+%26+Agentic+AI;Final-year+CS+student+%40+QUEST%2C+Pakistan;Open+to+AI%2FML%2C+Data+Science+%26+Software+roles" alt="Typing animation" />
+<img src="https://raw.githubusercontent.com/jotilohana21/jotilohana21/main/profile/banner.svg" width="100%" alt="Joti Lohana, AI/ML Engineer, Data Scientist and Software Developer" />
 
 <br>
 
-<a href="https://www.linkedin.com/in/joti-lohana-6471a62a6/"><img src="https://img.shields.io/badge/LinkedIn-BD5579?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:jotilohana789@gmail.com"><img src="https://img.shields.io/badge/Email-BD5579?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.kaggle.com/jotilohana"><img src="https://img.shields.io/badge/Kaggle-BD5579?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-<a href="https://youtube.com/@jotilohana-g1e"><img src="https://img.shields.io/badge/YouTube-BD5579?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.linkedin.com/in/joti-lohana-6471a62a6/"><img src="https://img.shields.io/badge/LinkedIn-241A33?style=for-the-badge&logo=linkedin&logoColor=C69B70" alt="LinkedIn"/></a>
+<a href="mailto:jotilohana789@gmail.com"><img src="https://img.shields.io/badge/Email-241A33?style=for-the-badge&logo=gmail&logoColor=C69B70" alt="Email"/></a>
+<a href="https://www.kaggle.com/jotilohana"><img src="https://img.shields.io/badge/Kaggle-241A33?style=for-the-badge&logo=kaggle&logoColor=C69B70" alt="Kaggle"/></a>
+<a href="https://youtube.com/@jotilohana-g1e"><img src="https://img.shields.io/badge/YouTube-241A33?style=for-the-badge&logo=youtube&logoColor=C69B70" alt="YouTube"/></a>
 <!-- Portfolio deploy hone ke baad ye line uncomment karke apna link daal dein:
-<a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-BD5579?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-C69B70?style=for-the-badge&logo=vercel&logoColor=171321&labelColor=241A33" alt="Portfolio"/></a>
 -->
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=jotilohana21&label=PROFILE+VIEWS&color=BD5579&style=flat-square" alt="Profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=C69B70&center=true&vCenter=true&width=760&lines=Building+explainable%2C+reliable+AI+systems;Computer+Vision+%7C+Generative+%26+Agentic+AI;Open+to+AI%2FML%2C+Data+Science+%26+Software+roles" alt="Typing animation" />
 
 </div>
 
----
+<br>
 
-## 💫 About Me
+## About
 
-I'm a final-year **Computer Science** student at **QUEST Nawabshah** (CGPA 3.65), focused on building **explainable, reliable AI** and clean, responsive web applications.
+I'm a final-year **Computer Science** student at **QUEST Nawabshah** (CGPA 3.65). I build explainable, reliable AI systems and clean, responsive web applications.
 
-I care about the parts that make AI dependable: leakage-aware evaluation, transparent scoring, audit trails and keeping humans in the loop. I have led a six-member team through two hackathons and worked with **79M+ rows** of production search data during my ML internship at **FlyRank**.
+I care about the parts that make AI dependable: leakage-aware evaluation, transparent scoring, audit trails and humans in the loop. I have led a six-member team through two hackathons and worked with **79M+ rows** of production search data during my machine learning internship at **FlyRank**.
 
 <div align="center">
 
-| 🎓 Education | 💼 Currently | 📍 Based in | 🎯 Open to |
+| Education | Focus | Location | Open to |
 |:---:|:---:|:---:|:---:|
-| BS Computer Science<br>QUEST, final year | Student leader &<br>AI/ML builder | Nawabshah,<br>Pakistan | AI/ML, Data Science<br>& Software roles |
+| BS Computer Science<br>QUEST, final year | ML, Computer Vision,<br>Agentic AI, Full-Stack | Nawabshah,<br>Pakistan | AI/ML, Data Science<br>& Software roles |
 
 </div>
 
----
+<br>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🩻 MedScribe AI
+### MedScribe AI
 **The Agentic Radiologist's Assistant.** Detects abnormalities in chest X-rays, explains them with Grad-CAM heatmaps and writes clinical reports plus patient summaries in English and Urdu through a LangGraph agent workflow. Built with a 6-member team in 48 hours.
 
 **Result:** 90.5% accuracy · 93.2% F1
 
 `PyTorch` `Grad-CAM` `LangGraph` `Streamlit`
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-BD5579?style=flat-square&logo=streamlit&logoColor=white)](https://medscrib-ai.streamlit.app/)
-[![Code](https://img.shields.io/badge/Code-171321?style=flat-square&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/jotilohana/medscribe-ai)
+[![Live Demo](https://img.shields.io/badge/MedScribe-Live%20Demo-C69B70?style=flat-square&labelColor=241A33&logo=streamlit&logoColor=C69B70)](https://medscrib-ai.streamlit.app/)
+[![Code](https://img.shields.io/badge/MedScribe-Code-A99AD6?style=flat-square&labelColor=241A33&logo=huggingface&logoColor=A99AD6)](https://huggingface.co/spaces/jotilohana/medscribe-ai)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧾 TrustFlow
+### TrustFlow
 **Agentic Invoice Verification System.** Extracts invoice data, runs 9 deterministic business-rule checks, calculates a transparent 0–100 risk score and returns Approve, Review or Reject, with an audit trail and human review for low-confidence cases.
 
 **Result:** rule-by-rule PDF audit reports
 
 `CrewAI` `Groq` `Supabase` `Streamlit`
 
-[![Live App](https://img.shields.io/badge/Live%20App-BD5579?style=flat-square&logo=streamlit&logoColor=white)](https://lnkd.in/dEjkJT2e)
-[![Code](https://img.shields.io/badge/Code-171321?style=flat-square&logo=github&logoColor=white)](https://lnkd.in/dxjMpvda)
+[![Live App](https://img.shields.io/badge/TrustFlow-Live%20App-C69B70?style=flat-square&labelColor=241A33&logo=streamlit&logoColor=C69B70)](https://lnkd.in/dEjkJT2e)
+[![Code](https://img.shields.io/badge/TrustFlow-Code-A99AD6?style=flat-square&labelColor=241A33&logo=github&logoColor=A99AD6)](https://lnkd.in/dxjMpvda)
 
 </td>
 </tr>
@@ -77,7 +71,7 @@ I care about the parts that make AI dependable: leakage-aware evaluation, transp
 <tr>
 <td width="50%" valign="top">
 
-### 📉 Content Decline Prediction
+### Content Decline Prediction
 **FlyRank research project.** Random Forest model that flags content likely to lose search traffic, trained on 79M+ rows with SQL and DuckDB. Leakage-aware validation against baselines, turned into a ranked content-action playbook.
 
 **Result:** reproducible research on real production data
@@ -87,15 +81,15 @@ I care about the parts that make AI dependable: leakage-aware evaluation, transp
 </td>
 <td width="50%" valign="top">
 
-### ⚡ PowerCast
+### PowerCast
 **Electricity demand forecasting for Pakistan.** Time-series analysis with ARIMA and regression models on historical grid data.
 
 **Result:** 18% lower RMSE
 
 `Python` `ARIMA` `Pandas` `Kaggle`
 
-[![Repository](https://img.shields.io/badge/Repository-171321?style=flat-square&logo=github&logoColor=white)](https://github.com/jotilohana21/PowerCast-AI-Electricity-Forecasting-Pakistan)
-[![Kaggle](https://img.shields.io/badge/Kaggle-BD5579?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/code/jotilohana/powercast-ai-electricity-forecasting-pakistan)
+[![Repository](https://img.shields.io/badge/PowerCast-Repository-A99AD6?style=flat-square&labelColor=241A33&logo=github&logoColor=A99AD6)](https://github.com/jotilohana21/PowerCast-AI-Electricity-Forecasting-Pakistan)
+[![Kaggle](https://img.shields.io/badge/PowerCast-Kaggle-C69B70?style=flat-square&labelColor=241A33&logo=kaggle&logoColor=C69B70)](https://www.kaggle.com/code/jotilohana/powercast-ai-electricity-forecasting-pakistan)
 
 </td>
 </tr>
@@ -103,19 +97,19 @@ I care about the parts that make AI dependable: leakage-aware evaluation, transp
 <tr>
 <td width="50%" valign="top">
 
-### 🩸 BloodBridge
+### BloodBridge
 **Smart Blood Donor & Request System.** Role-based dashboards for Admin, Donor and Requester, real-time emergency alerts, inventory management and a bilingual Urdu/English chatbot.
 
-**Award:** 🥈 2nd Place, QUEST Web Development Exhibition 2026
+**Award:** 2nd Place, QUEST Web Development Exhibition 2026
 
 `PHP` `MySQL` `JavaScript`
 
-[![Repository](https://img.shields.io/badge/Repository-171321?style=flat-square&logo=github&logoColor=white)](https://github.com/jotilohana21/BloodBridge)
+[![Repository](https://img.shields.io/badge/BloodBridge-Repository-A99AD6?style=flat-square&labelColor=241A33&logo=github&logoColor=A99AD6)](https://github.com/jotilohana21/BloodBridge)
 
 </td>
 <td width="50%" valign="top">
 
-### ☕ Cafe Management System
+### Cafe Management System
 Windows desktop application that supports cafe operations and simplifies everyday management tasks.
 
 **Built with:** C# and Windows Forms
@@ -126,9 +120,9 @@ Windows desktop application that supports cafe operations and simplifies everyda
 </tr>
 </table>
 
----
+<br>
 
-## 💻 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -136,11 +130,11 @@ Windows desktop application that supports cafe operations and simplifies everyda
 
 <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,opencv,pandas,numpy&theme=dark" alt="AI and ML" />
 
-<img src="https://img.shields.io/badge/Hugging%20Face-BD5579?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/LangChain-BD5579?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Streamlit-BD5579?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Jupyter-BD5579?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Kaggle-BD5579?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
+<img src="https://img.shields.io/badge/Hugging%20Face-241A33?style=flat-square&logo=huggingface&logoColor=C69B70" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/LangChain-241A33?style=flat-square&logo=langchain&logoColor=C69B70" alt="LangChain" />
+<img src="https://img.shields.io/badge/Streamlit-241A33?style=flat-square&logo=streamlit&logoColor=C69B70" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Jupyter-241A33?style=flat-square&logo=jupyter&logoColor=C69B70" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Kaggle-241A33?style=flat-square&logo=kaggle&logoColor=C69B70" alt="Kaggle" />
 
 **Web Development**
 
@@ -156,34 +150,36 @@ Windows desktop application that supports cafe operations and simplifies everyda
 
 </div>
 
----
+<br>
 
-## 🏆 Highlights
+## Highlights
 
-- 🤖 **Machine Learning Intern**, FlyRank AI (Jul to Sep 2026): Random Forest on 79M+ rows, leakage-aware evaluation
-- 🥇 **Top Performer**, Pak Angels Generative & Agentic AI Cohort 11, as **Team Lead** of MedScribe AI and TrustFlow
-- 🥈 **2nd Position**, QUEST Web Development Exhibition 2026 (BloodBridge)
-- 🌏 **GCI World 2026**, selected for the Matsuo-Iwasawa Lab, The University of Tokyo
-- 🏅 **ICSC 2026**, qualified for the Pre-Final Round with a Special Honour
-- 🎓 **AILP 2026 capstone: 9.5/10**, the REACH framework for ethical human-AI recruitment
-- 🧑‍🏫 **First speaker session:** Career Guidance Session for the 24BSCS batch at QUEST
-- 👩‍💼 **Leadership:** Secretary General (QUEST Students), Co-Lead (Mentor Tech Hub), Devsinc Campus Ambassador, ETL Online University Ambassador
+| | |
+|:--|:--|
+| **Machine Learning Intern** | FlyRank AI, Jul to Sep 2026. Random Forest on 79M+ rows with leakage-aware evaluation |
+| **Top Performer** | Pak Angels Generative & Agentic AI Cohort 11, as Team Lead of MedScribe AI and TrustFlow |
+| **2nd Position** | QUEST Web Development Exhibition 2026 (BloodBridge) |
+| **GCI World 2026** | Selected for the Matsuo-Iwasawa Lab, The University of Tokyo |
+| **ICSC 2026** | Qualified for the Pre-Final Round with a Special Honour |
+| **AILP 2026 capstone** | 9.5/10 for the REACH framework on ethical human-AI recruitment |
+| **First speaker session** | Career Guidance Session for the 24BSCS batch at QUEST |
+| **Leadership** | Secretary General (QUEST Students), Co-Lead (Mentor Tech Hub), Devsinc Campus Ambassador, ETL Online University Ambassador |
 
----
+<br>
 
-## 📜 Certifications
+## Certifications
 
 `Google AI Professional Certificate` · `Google: Nuts and Bolts of Machine Learning` · `Google Data Analysis with Python` · `NASA Open Science 101` · `Anthropic Academy: Claude API, Model Context Protocol, Agent Skills, Subagents, Claude Code` · `10Pearls: Deep Learning Essentials` · `JPMorgan, Deloitte and Quantium job simulations`
 
----
+<br>
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
 `Agentic AI workflows` · `Explainable AI` · `Computer Vision` · `LLM applications` · `Model Context Protocol` · `AI research` · `Full-stack development`
 
----
+<br>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <img src="./profile/stats.svg" height="180" alt="Joti's GitHub Stats" />
@@ -194,18 +190,12 @@ Windows desktop application that supports cafe operations and simplifies everyda
   <img src="https://raw.githubusercontent.com/jotilohana21/jotilohana21/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
 
----
-
 <div align="center">
+
+<br>
 
 **Build. Learn. Experiment. Improve. Repeat.**
 
-Technology becomes meaningful when we use it to solve real-world problems.
-
-<img src="https://img.shields.io/badge/Let's%20build%20something%20great-BD5579?style=for-the-badge&logo=github&logoColor=white" alt="Let's build something great" />
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:BD5579,100:171321&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:171321,100:C69B70&section=footer" alt="footer" />
 
 </div>
