@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Joti Lohana, AI/ML Engineer, Data Scientist and Software Developer" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15101F"/><stop offset=".55" stop-color="#1F1730"/><stop offset="1" stop-color="#2A1B33"/></linearGradient>
+<radialGradient id="gl" cx=".78" cy=".25" r=".5"><stop offset="0" stop-color="#A99AD6" stop-opacity=".28"/><stop offset="1" stop-color="#A99AD6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gg" cx=".05" cy=".9" r=".45"><stop offset="0" stop-color="#C69B70" stop-opacity=".22"/><stop offset="1" stop-color="#C69B70" stop-opacity="0"/></radialGradient>
+<linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#C69B70"/><stop offset="1" stop-color="#BD5579"/></linearGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#F4EDE8" fill-opacity=".07"/></pattern>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="mk"><rect x="0" y="380" width="1200" height="40" fill="url(#fade)"/></mask>
+<clipPath id="r"><rect width="1200" height="420" rx="22"/></clipPath>
+</defs>
+<style>
+.name{font:700 78px Georgia,'Times New Roman',serif;fill:#F4EDE8}
+.role{font:600 21px 'Segoe UI',Arial,sans-serif;fill:#A99AD6;letter-spacing:.3px}
+.desc{font:400 16px 'Segoe UI',Arial,sans-serif;fill:#F4EDE8;fill-opacity:.72}
+.pill{font:600 13.5px 'Segoe UI',Arial,sans-serif;fill:#C69B70}
+.num{font:700 34px Georgia,'Times New Roman',serif;fill:#C69B70}
+.lab{font:500 13px 'Segoe UI',Arial,sans-serif;fill:#F4EDE8;fill-opacity:.6}
+.code{font:500 16px 'Courier New',Consolas,monospace;white-space:pre}
+.file{font:500 12.5px 'Courier New',monospace;fill:#F4EDE8;fill-opacity:.45}
+.mq{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#A99AD6;fill-opacity:.8;letter-spacing:2px}
+.cv{transform-box:fill-box;transform-origin:right center}
+@keyframes t0{0%,0%{transform:scaleX(1)}8%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+.cv0{animation:t0 13s steps(22) infinite}
+@keyframes t1{0%,9%{transform:scaleX(1)}17%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+.cv1{animation:t1 13s steps(22) infinite}
+@keyframes t2{0%,18%{transform:scaleX(1)}26%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+.cv2{animation:t2 13s steps(22) infinite}
+@keyframes t3{0%,27%{transform:scaleX(1)}35%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+.cv3{animation:t3 13s steps(22) infinite}
+@keyframes t4{0%,36%{transform:scaleX(1)}44%,90%{transform:scaleX(0)}95%,100%{transform:scaleX(1)}}
+.cv4{animation:t4 13s steps(22) infinite}
+
+.run{animation:scroll 55s linear infinite}
+.dot{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cur{animation:blink 1s steps(1) infinite}
+.g{animation:drift 10s ease-in-out infinite alternate}
+@keyframes scroll{to{transform:translateX(-1400px)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.5}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-25px,15px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cv{transform:scaleX(0)}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#dots)"/>
+<rect class="g" width="1200" height="420" fill="url(#gl)"/>
+<rect width="1200" height="420" fill="url(#gg)"/>
+
+<!-- left content -->
+<rect x="64" y="52" width="372" height="34" rx="17" fill="#C69B70" fill-opacity=".08" stroke="#C69B70" stroke-opacity=".5"/>
+<circle class="dot" cx="86" cy="69" r="4.5" fill="#C69B70"/>
+<text class="pill" x="102" y="74">Open to AI/ML, Data Science &amp; Software roles</text>
+
+<text class="name" x="62" y="172">Joti Lohana</text>
+<rect x="64" y="190" width="72" height="3.5" rx="2" fill="url(#rule)"/>
+<text class="role" x="64" y="230">AI / ML Engineer  ·  Data Scientist  ·  Software Developer</text>
+<text class="desc" x="64" y="262">Final-year Computer Science student at QUEST Nawabshah,</text>
+<text class="desc" x="64" y="284">building explainable AI systems and modern web applications.</text>
+
+<g>
+<text class="num" x="64" y="344">79M+</text><text class="lab" x="64" y="365">rows analysed at FlyRank</text>
+<rect x="238" y="318" width="1" height="46" fill="#F4EDE8" fill-opacity=".18"/>
+<text class="num" x="262" y="344">90.5%</text><text class="lab" x="262" y="365">MedScribe AI accuracy</text>
+<rect x="436" y="318" width="1" height="46" fill="#F4EDE8" fill-opacity=".18"/>
+<text class="num" x="460" y="344">3.65</text><text class="lab" x="460" y="365">CGPA, final year</text>
+</g>
+
+<!-- code window -->
+<rect x="690" y="50" width="450" height="290" rx="16" fill="#1D1729" stroke="#F4EDE8" stroke-opacity=".14"/>
+<path d="M690 66a16 16 0 0 1 16-16h418a16 16 0 0 1 16 16v26H690z" fill="#F4EDE8" fill-opacity=".05"/>
+<circle cx="716" cy="71" r="5" fill="#C69B70"/><circle cx="734" cy="71" r="5" fill="#A99AD6"/><circle cx="752" cy="71" r="5" fill="#F4EDE8" fill-opacity=".35"/>
+<text class="file" x="1124" y="75" text-anchor="end">joti.py</text>
+<text class="code" x="716" y="122"><tspan fill="#A99AD6">class </tspan><tspan fill="#E9A9BB">Joti</tspan><tspan fill="#F4EDE8">(Engineer):</tspan></text><text class="code" x="716" y="152"><tspan fill="#F4EDE8">    focus = [</tspan><tspan fill="#C69B70">"ML"</tspan><tspan fill="#F4EDE8">, </tspan><tspan fill="#C69B70">"Vision"</tspan><tspan fill="#F4EDE8">, </tspan><tspan fill="#C69B70">"Agentic AI"</tspan><tspan fill="#F4EDE8">]</tspan></text><text class="code" x="716" y="182"><tspan fill="#F4EDE8">    stack = [</tspan><tspan fill="#C69B70">"Python"</tspan><tspan fill="#F4EDE8">, </tspan><tspan fill="#C69B70">"PyTorch"</tspan><tspan fill="#F4EDE8">, </tspan><tspan fill="#C69B70">"React"</tspan><tspan fill="#F4EDE8">]</tspan></text><text class="code" x="716" y="212"><tspan fill="#A99AD6">    def </tspan><tspan fill="#E9A9BB">build</tspan><tspan fill="#F4EDE8">(self):</tspan></text><text class="code" x="716" y="242"><tspan fill="#A99AD6">        return </tspan><tspan fill="#F4EDE8">explainable_ai()</tspan></text>
+<rect class="cv cv0" x="716" y="104" width="416" height="26" fill="#1D1729"/><rect class="cv cv1" x="716" y="134" width="416" height="26" fill="#1D1729"/><rect class="cv cv2" x="716" y="164" width="416" height="26" fill="#1D1729"/><rect class="cv cv3" x="716" y="194" width="416" height="26" fill="#1D1729"/><rect class="cv cv4" x="716" y="224" width="416" height="26" fill="#1D1729"/>
+<rect class="cur" x="716" y="256" width="10" height="3" fill="#C69B70"/>
+<text class="file" x="716" y="318">› model trained · explainable · deployed</text>
+
+<!-- tech marquee -->
+<rect x="0" y="376" width="1200" height="44" fill="#0F0B17" fill-opacity=".6"/>
+<rect x="0" y="376" width="1200" height="1" fill="#C69B70" fill-opacity=".3"/>
+<g mask="url(#mk)"><g class="run"><text class="mq" x="0" y="402" textLength="1400" lengthAdjust="spacing">PYTHON  ·  PYTORCH  ·  TENSORFLOW  ·  OPENCV  ·  LANGGRAPH  ·  CREWAI  ·  NEXT.JS  ·  REACT  ·  TYPESCRIPT  ·  PHP  ·  MYSQL  ·  DUCKDB  ·  SUPABASE  ·  STREAMLIT  ·  </text><text class="mq" x="1400" y="402" textLength="1400" lengthAdjust="spacing">PYTHON  ·  PYTORCH  ·  TENSORFLOW  ·  OPENCV  ·  LANGGRAPH  ·  CREWAI  ·  NEXT.JS  ·  REACT  ·  TYPESCRIPT  ·  PHP  ·  MYSQL  ·  DUCKDB  ·  SUPABASE  ·  STREAMLIT  ·  </text><text class="mq" x="2800" y="402" textLength="1400" lengthAdjust="spacing">PYTHON  ·  PYTORCH  ·  TENSORFLOW  ·  OPENCV  ·  LANGGRAPH  ·  CREWAI  ·  NEXT.JS  ·  REACT  ·  TYPESCRIPT  ·  PHP  ·  MYSQL  ·  DUCKDB  ·  SUPABASE  ·  STREAMLIT  ·  </text></g></g>
+
+<rect x="1" y="1" width="1198" height="418" rx="21" fill="none" stroke="#C69B70" stroke-opacity=".35"/>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphYzc2YjkwOC1iYTFmLTQwMWItYWRiOS03NGFmZTViMWJkOGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM3XCwXyVGuodQUN1WYqlNIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNmRhMmIwNy00YzlkLTRmZWQtOWEyMi1hOGNmMjUxZTg4ZWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoPrbhiHlAXRDfYhBzjWFlOQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfZxIZDF468XLJ7f6IxT4Tps7TkenEt3T0KJJovN8PjikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHjp73HgcA5t+oI5QlfL/IcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE55Z7UFEzoPj/W8ZycvRdVi3VgbvIoVyYOZDc/VVD8xZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR/RZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFjNzZiOTA4LWJhMWYtNDAxYi1hZGI5LTc0YWZlNWIxYmQ4Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI3MmU3N2FjLWFhMGMtNDBkMS04MDMwLWJlMzZhMGY4YTAyNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB9nEhkMXjrxcsnt/ojFPhOmztOR6cS3dPQokmi83w+OKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg7trdH5XAq46TzEp2awHnhafq+zX9+61Bwo9hcgQ5m2iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggyHQgrxisJHifshihUqFYjBCxTtw+yH5+ebFFODJ/CQZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEhiBqLFCXVJNNJaHM14HZRptlXXF7LFt4FltMAREoylXJ+UgnhPcX0Gz9BTOb4FAVi7E3Mj72MwrahR3gaT/kA=</c2pa:manifest></metadata></svg>
